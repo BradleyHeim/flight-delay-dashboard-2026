@@ -1,0 +1,178 @@
+{
+  "format": "FDRM-calibration-v1",
+  "note": "Reliability bins: 10 equal-width bins of the model's delay-risk value; predicted = mean value in bin, observed = share of flights in the bin that arrived 15+ min late, n = flights in bin. Aggregate evaluation only; never used to change scores, tiers or policy.",
+  "series": [
+    {
+      "id": "dev_2025_12",
+      "label": "December 2025 development check",
+      "flights": 207860,
+      "approximate": true,
+      "source": "Approximate values read from the December 2025 development calibration plot (model selection only).",
+      "bins": [
+        {
+          "predicted": 0.08,
+          "observed": 0.09,
+          "n": null
+        },
+        {
+          "predicted": 0.15,
+          "observed": 0.18,
+          "n": null
+        },
+        {
+          "predicted": 0.25,
+          "observed": 0.29,
+          "n": null
+        },
+        {
+          "predicted": 0.34,
+          "observed": 0.4,
+          "n": null
+        },
+        {
+          "predicted": 0.44,
+          "observed": 0.49,
+          "n": null
+        },
+        {
+          "predicted": 0.54,
+          "observed": 0.57,
+          "n": null
+        },
+        {
+          "predicted": 0.64,
+          "observed": 0.67,
+          "n": null
+        },
+        {
+          "predicted": 0.74,
+          "observed": 0.82,
+          "n": null
+        },
+        {
+          "predicted": 0.84,
+          "observed": 0.87,
+          "n": null
+        },
+        {
+          "predicted": 0.92,
+          "observed": 0.99,
+          "n": null
+        }
+      ]
+    },
+    {
+      "id": "holdout_2026",
+      "label": "January\u2013June 2026 holdout",
+      "flights": 1216752,
+      "approximate": false,
+      "source": "2026 holdout reliability audit (10 fixed score bands; aggregate only)",
+      "bins": [
+        {
+          "predicted": 0.0746,
+          "observed": 0.0814,
+          "n": 189714
+        },
+        {
+          "predicted": 0.1475,
+          "observed": 0.1592,
+          "n": 441793
+        },
+        {
+          "predicted": 0.2456,
+          "observed": 0.262,
+          "n": 276537
+        },
+        {
+          "predicted": 0.3451,
+          "observed": 0.3556,
+          "n": 156609
+        },
+        {
+          "predicted": 0.4445,
+          "observed": 0.4362,
+          "n": 82664
+        },
+        {
+          "predicted": 0.5439,
+          "observed": 0.5195,
+          "n": 41417
+        },
+        {
+          "predicted": 0.6427,
+          "observed": 0.5971,
+          "n": 18964
+        },
+        {
+          "predicted": 0.7409,
+          "observed": 0.6719,
+          "n": 7023
+        },
+        {
+          "predicted": 0.8366,
+          "observed": 0.7386,
+          "n": 1771
+        },
+        {
+          "predicted": 0.931,
+          "observed": 0.9115,
+          "n": 260
+        }
+      ]
+    }
+  ],
+  "holdout_2026_summary": {
+    "source": "2026 holdout reliability audit (aggregate tables only)",
+    "tiers": [
+      {
+        "tier": "priority",
+        "flights": 61897,
+        "share_of_flights": 0.0509,
+        "mean_score": 0.5074,
+        "observed_late": 0.4843,
+        "lift": 2.0384,
+        "share_of_all_delays": 0.1037
+      },
+      {
+        "tier": "monitor",
+        "flights": 182330,
+        "share_of_flights": 0.1498,
+        "mean_score": 0.3734,
+        "observed_late": 0.3763,
+        "lift": 1.584,
+        "share_of_all_delays": 0.2374
+      },
+      {
+        "tier": "routine",
+        "flights": 972525,
+        "share_of_flights": 0.7993,
+        "mean_score": 0.1853,
+        "observed_late": 0.1959,
+        "lift": 0.8244,
+        "share_of_all_delays": 0.6589
+      }
+    ],
+    "brier": 0.16373,
+    "brier_baseline": 0.18114,
+    "mean_score": 0.22985,
+    "observed_rate": 0.23759,
+    "score_quantiles": {
+      "p50": 0.1936,
+      "p90": 0.4296,
+      "p99": 0.6755,
+      "max": 0.9887
+    },
+    "high_scores": {
+      "ge90": 260,
+      "ge95": 51,
+      "band_95_98": {
+        "flights": 46,
+        "observed_late": 0.8261,
+        "ci": [
+          0.6928,
+          0.9091
+        ]
+      }
+    }
+  }
+}

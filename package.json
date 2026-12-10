@@ -1,0 +1,27 @@
+{
+  "name": "flight-delay-risk-monitor",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "scripts": {
+    "data": "python3 scripts/build_data.py --src ./source_data --out public/data",
+    "verify": "node scripts/verify_all_scores.mjs /tmp/fdrm_app_scores.csv && python3 scripts/compare_scores.py ./source_data /tmp/fdrm_app_scores.csv",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "outcomes": "python3 scripts/build_outcomes.py --src ./source_outcomes --days public/data/days --out public/data/outcomes",
+    "costtable": "python3 scripts/build_cost_table.py --flights './source_data/flight_detail_part*.csv' --outcomes public/data/outcomes --out public/data/holdout_cost_table.json"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}

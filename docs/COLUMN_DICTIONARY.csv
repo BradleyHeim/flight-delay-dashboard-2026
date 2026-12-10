@@ -1,0 +1,46 @@
+column,definition
+flight_id,Stable unique flight row ID; never infer missing business metadata.
+flight_code,Display airline and flight number.
+flight_number,See V15 source contract for exact meaning and units.
+tail_number,Aircraft tail number when BTS reported it; may be unavailable and does not establish future aircraft assignments.
+airline,Carrier code for selection and grouping.
+carrier_name,"Readable carrier name, when available."
+origin,Three-letter origin airport code.
+dest,Three-letter destination airport code.
+route_display,Display route string.
+departure_date_local,Scheduled departure local calendar day; default historical board date.
+simulation_date_local,"Origin-local day of this particular flight’s prediction cutoff, NOT one common forecast issuance time."
+departure_local_iso,Pre-rendered local scheduled departure with time-zone label.
+arrival_local_iso,Pre-rendered scheduled arrival with time-zone label.
+prediction_cutoff_utc,Individual cutoff exactly 24 hours before scheduled departure; no information after cutoff used for the prediction.
+scheduled_departure_utc,Scheduled UTC departure.
+scheduled_arrival_utc,Scheduled UTC arrival.
+delay_probability,Uncalibrated estimated probability/risk score for arrival 15+ minutes late; higher means riskier.
+predicted_on_time_probability,1 − delay_probability.
+predicted_delay_15m,Original 0.50 class label; NOT the dashboard alert policy.
+priority_alert_top5,1 means top ceil(5%) of airline/date group.
+monitor_alert_top20,"1 means top ceil(20%) of airline/date group, INCLUDING priority flights."
+operational_tier,priority / monitor / routine; mutually exclusive labels.
+airline_day_risk_rank,1 = highest predicted risk within airline and departure_date_local.
+airline_day_eligible_flights,Eligible flights in that same airline/date group.
+airline_day_risk_percentile,V15 ranking measure; 1 indicates highest risk (not statistical percentile confidence).
+origin_temperature_2m,24h-ahead forecast near-surface temperature at origin.
+dest_temperature_2m,24h-ahead forecast near-surface temperature at destination.
+origin_visibility,Forecast visibility at origin (check source units in original weather contract).
+dest_visibility,Forecast visibility at destination (check source units).
+origin_precipitation,Forecast precipitation (check source units).
+dest_precipitation,Forecast precipitation (check source units).
+origin_cloud_cover,Forecast cloud cover (check source units).
+dest_cloud_cover,Forecast cloud cover (check source units).
+origin_weather_code,Forecast weather-code category at origin.
+dest_weather_code,Forecast weather-code category at destination.
+origin_wind_speed_10m,Forecast 10m wind speed at origin (check source units).
+dest_wind_speed_10m,Forecast 10m wind speed at destination (check source units).
+origin_wind_gusts_10m,Forecast 10m wind gusts at origin (check source units).
+dest_wind_gusts_10m,Forecast 10m wind gusts at destination (check source units).
+hist_route_30d_rate,As-of-cutoff 30-day historical route delay rate.
+hist_route_30d_count,Number of prior eligible records underlying route rate.
+operator_route_rate_30d,As-of-cutoff airline + route historical delay rate (dashboard context; NOT necessarily model predictor).
+operator_route_n_30d,Count underlying operator-route rate.
+operator_flight_rate_14d,As-of-cutoff airline + flight-number 14-day rate (dashboard context).
+operator_flight_n_14d,Count underlying operator-flight rate.

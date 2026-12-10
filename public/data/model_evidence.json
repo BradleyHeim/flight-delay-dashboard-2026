@@ -1,0 +1,91 @@
+{
+ "source": "Six-fold chronological development validation, July–December 2025 (aggregate results only)",
+ "period": "July–December 2025",
+ "months": [
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ],
+ "fold_count": 6,
+ "training_cap_per_fold": 650000,
+ "embargo_days": 3,
+ "features_with_weather": 48,
+ "features_without_weather": 32,
+ "margin": 0.01,
+ "models": [
+  {
+   "id": "CatBoost",
+   "name": "CatBoost with weather (final model)",
+   "mean": 0.443614,
+   "sd": 0.061411
+  },
+  {
+   "id": "XGBoost",
+   "name": "XGBoost with weather",
+   "mean": 0.439985,
+   "sd": 0.060311
+  },
+  {
+   "id": "Logistic",
+   "name": "Logistic Regression with weather",
+   "mean": 0.417867,
+   "sd": 0.063051
+  },
+  {
+   "id": "CatBoost_NoWeather",
+   "name": "CatBoost without weather",
+   "mean": 0.398617,
+   "sd": 0.05293
+  }
+ ],
+ "paired": {
+  "weather": {
+   "name": "CatBoost with − without weather",
+   "mean": 0.044997,
+   "sd": 0.016646,
+   "monthly": {
+    "2025-07": 0.049311,
+    "2025-08": 0.025418,
+    "2025-09": 0.026151,
+    "2025-10": 0.059793,
+    "2025-11": 0.044099,
+    "2025-12": 0.065209
+   }
+  },
+  "logistic": {
+   "name": "CatBoost − Logistic Regression",
+   "mean": 0.025747,
+   "sd": 0.011215,
+   "monthly": {
+    "2025-07": 0.012899,
+    "2025-08": 0.015895,
+    "2025-09": 0.018237,
+    "2025-10": 0.036075,
+    "2025-11": 0.037423,
+    "2025-12": 0.033951
+   }
+  },
+  "xgboost": {
+   "name": "CatBoost − XGBoost",
+   "mean": 0.003628,
+   "sd": 0.004288,
+   "monthly": {
+    "2025-07": 0.002209,
+    "2025-08": 0.003084,
+    "2025-09": -0.000163,
+    "2025-10": -0.000807,
+    "2025-11": 0.007372,
+    "2025-12": 0.010076
+   }
+  }
+ },
+ "weather_operational": {
+  "budget": "Top 20% of each validation month, ranked globally (not the dashboard's per-airline/day list)",
+  "additional_identified_total": 8879,
+  "calendar_days": 184,
+  "additional_identified_per_day": 48.2554
+ }
+}
