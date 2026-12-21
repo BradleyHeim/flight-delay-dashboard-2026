@@ -13,7 +13,7 @@ Within a minute a coordinator can answer:
 
 It is a decision-support tool, not a dispatch system. It does not know crew, gate, passenger or aircraft-connection data, and it never says it does.
 
-**Live dashboard:** _not yet deployed — add the GitHub Pages URL here after deployment (see below)._
+**Live dashboard:** (https://bradleyheim.github.io/flight-delay-dashboard-2026/)
 **Claude-hosted preview:** https://claude.ai/artifact/GbeCgWXihHUEuJXc2oXRSL (shared from claude.ai; check in a signed-out window whether viewers need a Claude login). The permanent, account-free URL comes from GitHub Pages below.
 
 ---
