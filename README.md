@@ -15,7 +15,7 @@ It is a decision-support tool, not a dispatch system. It does not know crew, gat
 
 **Live dashboard:** https://bradleyheim.github.io/flight-delay-dashboard-2026/
 
-**Data Set** Check out the dataset used: https://www.kaggle.com/datasets/bradleyheim/us-flight-delays-and-historical-weather-20242026
+**Data Set:** Check out the dataset used for the project - https://www.kaggle.com/datasets/bradleyheim/us-flight-delays-and-historical-weather-20242026
 
 ---
 
