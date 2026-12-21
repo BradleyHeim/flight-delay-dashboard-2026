@@ -13,7 +13,9 @@ Within a minute a coordinator can answer:
 
 It is a decision-support tool, not a dispatch system. It does not know crew, gate, passenger or aircraft-connection data, and it never says it does.
 
-**Live dashboard:** (https://bradleyheim.github.io/flight-delay-dashboard-2026/)
+**Live dashboard:** https://bradleyheim.github.io/flight-delay-dashboard-2026/
+
+**Data Set** Check out the dataset used: https://www.kaggle.com/datasets/bradleyheim/us-flight-delays-and-historical-weather-20242026
 
 ---
 
